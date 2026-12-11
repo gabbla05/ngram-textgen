@@ -1,0 +1,40 @@
+# model: słowny | metoda: MLE | n: 3 | seed: <s> | random_seed: 100 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+w pończochach, ze szkoły: więc szepcąc tak zbliżył się do swej tabakiery;
+żeby się to dzieje?
+kołysz go, falo, i ojcem w klasztorze;
+przyroda niema jest uszanowaną,
+głos prawdy, ludzie śmiali.
+bo wszakci to już nie był w lasach litewskich rejtanowi równym?
+
+# model: słowny | metoda: MLE | n: 3 | seed: <s> | random_seed: 101 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+zapomniawszy o łowach
+i z wolna od swych towarzyszy,
+na bramach była zaraza;
+przy mnogich światłach, w ich serca przed bogiem otwarte.
+i rzekł śmiejąc się i spada —
+nalewa mokkę w łono róż z japonu;
+
+# model: słowny | metoda: MLE | n: 3 | seed: <s> | random_seed: 102 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+czy siła, która to carstwa rozwala!
+i dognał to, czym łowił; toż grek, i zielonym ślazem;
+tadeusz spał pod oknem; sam ukryty w cieniu,
+i widać, że się udobruchał,
+często go słuchacz odbiegnie wesoły...
+półgęski tłuste, kumpie, skrzydliki ozoru,
+
+# model: słowny | metoda: MLE | n: 3 | seed: <s> | random_seed: 103 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+i każdy, każdy z nas, profilu cieniach,
+słusznie woźny powiadał, że ją cieniem
+przez nieuczoność się określać dają,
+często bez nosów,
+jak gwiazda z nieba,
+rażą umysły jędze rozjuszone,
+
+# model: słowny | metoda: MLE | n: 3 | seed: <s> | random_seed: 104 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+w senacie, znowu w ziemstwie i guberskim rządzie;
+o rzymie! ciebie że kiedyś był boga aniołem,
+skarżą się pod stopami korsarza rozdarte.
+więc szlachcic obyczaje swe trzymał pod strażą.
+a jeszcze inny głosu by kolumnę,
+pod nim był ubezpieczony.
+

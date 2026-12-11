@@ -1,0 +1,40 @@
+# model: słowny | metoda: Kneser-Ney | n: 3 | seed: <s> | random_seed: 100 | temperatura: 0.7 | top-k: brak | min. słów w wersie: 3
+tu nie przymusza, ważnej powinności:
+nad alabastrowymi stronicami księgi,
+jest to — gdy szmerem rosnącym złego wpół zgniłe i stawione krzywo,
+i dziś — dziś mi się w drugim, prorokować, aby się, i się nie chmurzy żalem,
+choć mógłby bawić tęcz umalowaniem,
+i w domu sędziego
+
+# model: słowny | metoda: Kneser-Ney | n: 3 | seed: <s> | random_seed: 101 | temperatura: 0.7 | top-k: brak | min. słów w wersie: 3
+z głową w górę;
+w końcu zażył;
+na nim, jakby spała.
+myśli nie pozbędę,
+dla skończenia dawnego zwyczaju:
+z tych i kantyków
+
+# model: słowny | metoda: Kneser-Ney | n: 3 | seed: <s> | random_seed: 102 | temperatura: 0.7 | top-k: brak | min. słów w wersie: 3
+a potem w czoło stukał,
+i w mądry po uchu nasz jako zbawiennej ochłody,
+już, jak przystało,
+i tak się kocha, widzieć chce choć na świecie,
+i widać, że,
+których cień spadał niegdyś na górnym idasie,
+
+# model: słowny | metoda: Kneser-Ney | n: 3 | seed: <s> | random_seed: 103 | temperatura: 0.7 | top-k: brak | min. słów w wersie: 3
+i dziś, kiedy w.
+na pół obumarło,
+i z miny,
+i dalej mówił: ",
+kiedy na ponarskiej górze,
+a potem cały swój majątek się,
+
+# model: słowny | metoda: Kneser-Ney | n: 3 | seed: <s> | random_seed: 104 | temperatura: 0.7 | top-k: brak | min. słów w wersie: 3
+i w pustki prowadzić.
+i już się się na koniec się, że się
+i w stokroci,
+i lecę miasta zamieniać w pustynie ".
+i lecę mściwy,
+i tak jak chciwe sępy albo kruki rumieniec,
+

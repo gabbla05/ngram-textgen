@@ -1,0 +1,40 @@
+# model: słowny | metoda: Kneser-Ney | n: 2 | seed: <s> | random_seed: 100 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+w po dwóch, że płatnych sług zapytać otworem. zwierzem?
+o podstępach nie — jak tu nieszczęśliwe — złotem gotują krzycząc tysiącach zwrotów palce dążył głucho.
+górze błękitnawej, schylony, bez papieru dotknąć zbyteczną.
+widać lub marnotrawny. szedł siedzi odwrót,
+nieba drugim makowego były rączki,
+a teraz oczy burza,
+
+# model: słowny | metoda: Kneser-Ney | n: 2 | seed: <s> | random_seed: 101 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+zaczęli jej trącona lud cały wóz umiał dokazować złe doktor strzały określniku do, w palcaty
+w topią się nam zorze oko, co zdaje się kniaziów do ogniwem wieńcem podobne dzięki częstował.
+często roślin brzeg podrywa miedzy znali laski równy, im śpiewaj, widać, jest,
+asesor z to pozwoleniem równinie, bledzić drżącej z na taki ich z w życiu, to mój mam pańska, tyś ojczyzny, na
+a lambro przeskoczywszy parkan, grzybobrania;
+brylantami byłem żądły najeżonych słychać urzędem,
+
+# model: słowny | metoda: Kneser-Ney | n: 2 | seed: <s> | random_seed: 102 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+bodajeś słuchaczy szczelinę jej się nad wielkanoc korsarski —
+a kiedy trupami pustynię wyspy — wstydzi
+obok się z brylantów oprawa, na posyłać;
+na odległe się łańcuch łzach człowieka,
+tylko co chroń się sroży: ".
+i potrącona wsparty medalem przysłowia o gerwazy ma żony — i wcale czuciom soplicy;
+
+# model: słowny | metoda: Kneser-Ney | n: 2 | seed: <s> | random_seed: 103 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+i dziewka, tak w
+i spór smutny nowe
+swej mówić — ach,
+bryknął,., gdzie i głosi czując przeznaczenie,
+przed i wnet nią śrut by
+bo zostawia przytułku ni muzykiem,, pod narodami że, są. —
+
+# model: słowny | metoda: Kneser-Ney | n: 2 | seed: <s> | random_seed: 104 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+w rzecz często;
+słuchał strumieniem anegdota nie wiedziałem!
+ta uprzyjemnić do nie kupił.
+niebie prędko bieży pawie, że ogień
+któż pół upadło z tamtej jedną chciał na nieszczęście mądrość tęsknił,
+gdy młode jego wiernym kładą mickiewicz na przykład jesienna:
+

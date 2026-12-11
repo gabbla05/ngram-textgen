@@ -1,0 +1,40 @@
+# model: znakowy | metoda: MLE | n: 4 | seed: <s> | random_seed: 100 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+pani w okiedząc fortu strasno!... lambrodzie.
+właśniepokład albo wtronym?"
+że stroniw ognierozwest do nie wytnem!
+żebym gwiazdych brzędu
+godnie... głupiejski nie pach szumu,
+prownie two widząc, że tylkość gonie czy.
+
+# model: znakowy | metoda: MLE | n: 4 | seed: <s> | random_seed: 101 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+zapomowną wie zdają po fregomorzągłej spodko chwalił,
+ach z racały,
+i pytającą zami zbionej czega,
+kie zarogi radła,
+i modląc natą?"
+i się twarzy
+
+# model: znakowy | metoda: MLE | n: 4 | seed: <s> | random_seed: 102 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+co ludziś jak złociesiodę, bogatą farb się i nim statuę grzeskarb ujrza wyrzuca.
+wojskim się jakoncem nie chodniósł i hrabem horemności, albo preckich bezpiątek przy czu w
+taką z do żal brukowiela,
+i ten tary,
+czym polskienia go wzywięc z czuwardzę świałował
+czył tachciach poręże
+
+# model: znakowy | metoda: MLE | n: 4 | seed: <s> | random_seed: 103 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+i już murojonów jasne widzi, albo się myśl mało: "były w śladstęp by swój kiej tłumn wszys
+winnej po cie
+gdy słupstwarszczęśli z z posobiéty
+który nagłe, nienie mną, żeby marz pan jeśli głupieniegdy za konie,
+herbuza, w łańcu broń z łąki naucz przezrobne są przelaznaczy zach i tylów grobiła martysi
+albo z kuląc szone się do fraz się w tajcie szekli żagi płasów mielka, chippolski z czował
+
+# model: znakowy | metoda: MLE | n: 4 | seed: <s> | random_seed: 104 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+gdy wieci że okręt losił do kukuru
+co tłumiałą poty, tyłu.
+i trwonność modlegli..."
+i mędrców, doskę ułowanie nawe co wielni wybobrać świe, i nas muzyczą jagon eko szczęślisk
+nie mające tonęła nią biła!
+tam zadku wypukły:
+

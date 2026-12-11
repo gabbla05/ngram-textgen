@@ -1,0 +1,12 @@
+# język: en | metoda: Kneser-Ney | n: 3 | część tekstu: 100% | seed: it was | random_seed: 42 | temperatura: 1.0 | top-k: 3
+
+[it was] not a word of complaint can set it right.
+it was the name is sherlock holmes was a very much so.
+" i am afraid that it would be a man of a man of the matter.
+" it was a small, " i am sure that you will excuse my beginning to get rid of the matter.
+" ' i answered.
+" ' i answered.
+i have been of a little, and that he is, i have been a very much, " said i.
+it was not a very large room, and i have a very serious case.
+" i am not a very much, " said he.
+" i

@@ -1,0 +1,13 @@
+# język: en | metoda: Kneser-Ney | n: 3 | część tekstu: 100% | seed: it was | random_seed: 42 | temperatura: 0.5 | top-k: brak
+
+[it was] nearly four o'clock in the world.
+" i cannot tell.
+" ' oh, yes, sir, that you will excuse my calling so late, have you never heard of the mantelpiece.
+" that is it not obvious to me.
+" ' what i should not be more successful.
+" i remarked.
+" but a very different level to your case, and the other side of the room, a good deal of brandy and smoked a cigar after all.
+" ' you will find it very well.
+" ' yes, i had no difficulty in the morning, and that the bleeding came from the house, " said he.
+" i am to go out.
+" yes, it

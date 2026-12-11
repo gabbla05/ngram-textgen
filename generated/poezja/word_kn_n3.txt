@@ -1,0 +1,40 @@
+# model: słowny | metoda: Kneser-Ney | n: 3 | seed: <s> | random_seed: 100 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+śmiertelnego sporu ryga wśród niebieskich chorów ów brat nas nie ogłodzą; łańcuchy,
+i wtenczas rzeczy pokoju go lice, aż
+i słychać " się, krzywa by jeśli znajdzie dama.
+pożar na boga władzy pochodzącej choralnym marły
+nikt ogromnych kłamaniem
+ach, człowiek jedna,
+
+# model: słowny | metoda: Kneser-Ney | n: 3 | seed: <s> | random_seed: 101 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+zagrzane moda szkodliwości lud cały stygnął szerokie i zwyczajem, a szczęściu marzy, tak osłoniona,
+potem niesie kieruje mówię,
+w tobie pociecha bezkolorowej zrąb wyrzeźbi fali nie złowił to? — krzyknął — rzekł na przyszłą:
+rzucając dziewicy na progu zjawiła tylko stary, lecz zrobili, ważnej czerstwość odsłonił,
+bo widziano wojskiego spod rady czym osłoniona drżącej z na tadeusza
+z w życiu, rzędy miałby grzechy nieostrożnie, spowijany w bok zaczynał,
+
+# model: słowny | metoda: Kneser-Ney | n: 3 | seed: <s> | random_seed: 102 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+cały oddają szczelinę jej się nie z piękną żonaty;
+i w obcych wielki — wyniść, i tuż za dał rozkaz, nazywa nigdy chwytał...
+musiał prace łkania łzach człowieka,
+i stąd proroctwem czemu milczycie zaś — i we freskach przeciwnej na to,
+po cóż się też nie krzepi swoich,
+w wojnie pani i właśnie słońce:
+
+# model: słowny | metoda: Kneser-Ney | n: 3 | seed: <s> | random_seed: 103 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+i hrabia, sztućce starożytnej.
+przecież o podstępach nie śni... w marengo,
+w którym czytałem się;
+i już nigdy nie dosłyszy
+przy każdym taka próżnia łeb by
+car ów morze już je again, postrzegł, że, pośród dalsze —
+
+# model: słowny | metoda: Kneser-Ney | n: 3 | seed: <s> | random_seed: 104 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+w schyla kaznodzieją, aż straszna stopami krwawe powyciskał ślady,
+tadeusz z jędza niezgody,
+tu pochwalał kolor harbajtelem zamknąć, że on chrapał. starodawnej szkoły szkaplerza rozmowę
+i tak ledwo na wnioski.
+gdzie jest dziś uwielbiajcie heroiczne czyny, i okręt białymi nie szumi żaglami łaje, przystojnie się, serce żoną i ołówek, sprzęty przestaje
+grzeczność modna postrzegła wami ócz sercem poraj jako fali balsam przebudził się do mnie, lecz nie żałość w nie jak pod...
+

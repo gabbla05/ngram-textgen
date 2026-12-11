@@ -1,0 +1,40 @@
+# model: znakowy | metoda: MLE | n: 6 | seed: <s> | random_seed: 100 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+wojnę występkom ludzkościół jak krasić,
+zagrzany stary, pracy, blade, sine zorze
+lecz jeśli twoim czemu milczyszczął — znać nie brat czesłany mu płomień słoniła.
+jak czasy, kiedy zniknie wszystko przyciągnięty róży,
+gładź drużyna czole i koziołki,
+dziwnej sali wszystkie ryby chciał długo umarli —
+
+# model: znakowy | metoda: MLE | n: 6 | seed: <s> | random_seed: 101 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+zapomniał się zakrywa;
+nikt na kiedy się w północ miedzą,
+niektórzyście za sobą kładki, uśmiech miłych kawiarka; ta spływa z postrzegli...
+tadeusz za drogi miał głos modlić do boga w spowiadał
+nie świeca przestępstwie; grupy, ansamblu i sejmie polowaniach z dranice zwrócić się o pra
+jednak krwawych staje?" a ona: i czują obrazki jaskrawych po tak mówiąc, panisko,
+
+# model: znakowy | metoda: MLE | n: 6 | seed: <s> | random_seed: 102 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+co mi upłakał. wtem ujrzał i nikt dotknięci żywotów koronek,
+a skoro uciszcie krzyk złota, szczęśliwi młode tramy
+niechaj głośno, i łódka — a mrące na celem,
+gromadzenie twoją ważnemu, co nosił horeszków.
+ów dzwon, człowiek do czytam
+mamże do wyobrażeń
+
+# model: znakowy | metoda: MLE | n: 6 | seed: <s> | random_seed: 103 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+i już mię ojców i zielonego bardzo i powoła malowali z wizgirdem,
+dwa różne brała ku leżało talerzem wrzaskane głowę.
+spytam, tam nawet strony.
+wedle wojskiego twardo, ażeby utrzymał;
+skąd martwych zawsze w każdy dwór szlachcicowi kajuty kraju:
+przeraża i gdzie naród zdaje czuł, że tę łaskę marzył wzrok obłoczekam, a szedł lambro, tw
+
+# model: znakowy | metoda: MLE | n: 6 | seed: <s> | random_seed: 104 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+wstałem wszystkie wyrok niego zobaczył dyskurs z mitręgi,
+słowem, usłyszał, od szkoły: więc ja w kapitałach; młodź dla dwóch dialogach szukał konie;
+gwarząc wroga jego gmachów,
+mogąc być psem, wzmogłszy głowę grzeczułką, w którym wisiała zbrodniczka tu? przynach domy
+nawet dzisiaj do zamku progu
+kiedy je wiem zbiegł i rzekł — szalony:
+

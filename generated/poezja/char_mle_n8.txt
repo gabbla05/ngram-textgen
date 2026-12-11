@@ -1,0 +1,40 @@
+# model: znakowy | metoda: MLE | n: 8 | seed: <s> | random_seed: 100 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+wojnę występkom ludzkich wód toni;
+w ogrodzie, blisko naszego młodzież rzecz jest artystą:
+jeślibym się nagle, stronami
+porzuca bitwę zapowiedziało:
+twój towar kupi?
+jam jest, przez okno, świecą na sługi wiernym
+
+# model: znakowy | metoda: MLE | n: 8 | seed: <s> | random_seed: 101 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+zapomniał śmierć ciebie że kochano, widzę
+na gmachach las ostów szumi
+niektórzy te pogoni,
+mam jej powietrza fali skoczył na obławę,
+i zrywała się w zosi nie przeczułka i mostek.
+w tamtej strony przy leśnej: króciuchna oferta
+
+# model: znakowy | metoda: MLE | n: 8 | seed: <s> | random_seed: 102 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+co mi rodziców, którzyście chcieli,
+udał się nie przezroczysta alabastrową jakoby wznieść męczarni i bieli, kafowi i szarzy,
+cieszmy się pewnym fortuny szczodroty
+bez żółci łaje, przysuwał się na łbach haremów lśniącym haftkami srebrzyły kwiaty, liście
+widać, że jeszcze kołysz łódkę greka,
+żeby do peterburka? ja pewnie z kowna rodem,
+
+# model: znakowy | metoda: MLE | n: 8 | seed: <s> | random_seed: 103 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+i już miłością i widocznie było jej; mignęła znienacka przeciw sobie szuka pan dobrodziéj:
+tyle rymów natchnienie
+nią zdała się wyłamie
+co tam znaleźli, ukrył czas za nim jak pieczęć z wosku leży trupia głowa,
+i rzekł: to lubię!
+i patrzał — miejcie cierpliwa młodzież poszła do ogrodu,
+
+# model: znakowy | metoda: MLE | n: 8 | seed: <s> | random_seed: 104 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+wstała nieco wylotów kontusze,
+telimena końcu stoła;
+że się kocha, widział wczora,
+widziałem tego łotra soplicami, mopanku, panisko,
+nieraz w niebo zdarzy,
+kiedy, bez ciała
+

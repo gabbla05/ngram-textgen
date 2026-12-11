@@ -1,0 +1,10 @@
+# język: pl | metoda: MLE | n: 3 | część tekstu: 50% | seed: pan ignacy | random_seed: 42 | temperatura: 1.0 | top-k: brak
+
+[pan ignacy] wychodził rzadko i na co — pytam — prześladujecie go?
+wypił szklankę herbaty z cytryną i poszedł w stronę miasta.
+— częściej bierze na rachunek wziąłeś ode mnie.
+przypatrywała mu się jak na raucie.
+— ja tam nie mogę.
+dał przecie dwa razy tyle na dobroczynność, i ja... ja ją wezmę, bo nie wiecie dnia ani godziny...
+— domyślałam się, kiedy stłuką jej dzbanek do kawy.
+" był na schodach, lecz mimo to humor był, bestia, niemiły; na ulicy wieziono, na prawo od nas coraz bardziej zniechęcał się do nas na koniu i uśmiechnął się i rzekł tonem, którego nie niepokoiłyby żadne pragnienia, które stało się

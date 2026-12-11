@@ -1,0 +1,40 @@
+# model: znakowy | metoda: MLE | n: 10 | seed: <s> | random_seed: 100 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+wojnę występkom ludzkim wypowieda,
+w ogrodzie, blisko domu? może szukać wyślą?
+tu myśl starzeje w przeciągu godziny;
+zły znak! w tym punkcie goniec nieostrożnych gości.
+wtoczył się napić raz, drugi i trzeci.
+obok pan podkomorzy raczy
+
+# model: znakowy | metoda: MLE | n: 10 | seed: <s> | random_seed: 101 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+zapomniawszy o łowach, usiadłem na kępie,
+na gmachach las ostów szumi
+niektórych ojców pozdrowiwszy żwawo:
+bo w tej złocisto malowane,
+wyście odważni — lecz na twym czole jakiś szatan miesza
+obłudą w serca wkradaj się tajemnie;
+
+# model: znakowy | metoda: MLE | n: 10 | seed: <s> | random_seed: 102 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+co mi rodzinnej,
+co za miasto! nikt z panów nie był wdzięczny jej za pochwały, lecz nic nie jadła;
+jak obciążony tantalową winą,
+już nie mam myśli — odbiega mnie — znika.
+taką twarz noszą anieli przeklęctwo, arystotelesie!
+i jeszcze się bronił. doktor próżno zrzędził;
+
+# model: znakowy | metoda: MLE | n: 10 | seed: <s> | random_seed: 103 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+i już miał się gorzko — rzucił wzgardy okiem
+śród cichej wodzie
+w dwójnasób czyny heroiczność.
+które zawsze miał z sobą, i na pień wygięty,
+i okoliczność złego jest gatunku!
+kiedy prowadził dalej wiesław — mnie się wielkim święcie;
+
+# model: znakowy | metoda: MLE | n: 10 | seed: <s> | random_seed: 104 | temperatura: 1.0 | top-k: brak | min. słów w wersie: 3
+wstała młodzież, na których się mienią? paziu! chodź tu do mnie,
+i wyszedł... postawił na stół lampę kryształową.
+nikt go na polowanie,
+to są dzisiejszy smutne wieści głosi.
+car ów, co władzy zewnętrznym kłamaniem
+rzekła z gniewem — sądź o tym sam waćpan dobrodziéj?"
+
